@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pertemuan 2</title>
+    <link
+      rel="icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFFUTi1RsVDFSupmzDUJ5I3ZHBtwz043rbHQ&s"
+    />
+    <style>
+      body {
+        font-family: monospace;
+      }
+      .main-main-content {
+        display: flex;
+        justify-content: center;
+      }
+      .th-nama {
+        width: 200px;
+      }
+      td {
+        text-align: center;
+      }
+      .main-content {
+        width: 40%;
+        margin-right: 50px;
+      }
+      h1 {
+        text-align: center;
+      }
+      table {
+        margin: 0px auto;
+        border-color: rgba(149, 149, 149, 0.2);
+      }
+      .btn-tambah {
+        width: 100px;
+        display: block;
+        margin: 0px auto;
+        cursor: pointer;
+        margin-bottom: 10px;
+        padding: 5px;
+        background-color: blue;
+        border: none;
+        color: white;
+        border-radius: 2px;
+        box-shadow: 1px 1px 5px 2px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-tambah:hover {
+        background-color: rgb(24, 8, 126);
+        transform: scale(1.1);
+        transition: 0.5s ease-in-out;
+        transition-delay: 0.5s;
+      }
+
+      .second-content {
+        width: 40%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        width: 350px;
+        height: 450px;
+        border-radius: 5px;
+        box-shadow: 2px 2px 10px 1px rgba(0, 0, 0, 0.3);
+      }
+      form input {
+        height: 30px;
+        width: 250px;
+        margin: 0px auto;
+        margin-top: 20px;
+        border-radius: 6px;
+        border: 1px solid rgba(0, 0, 0, 0.4);
+        padding-left: 10px;
+      }
+
+      .btn-login,
+      .btn-reset,
+      .btn-kembali {
+        height: 30px;
+        width: 258px;
+        margin: 0px auto;
+        margin-top: 20px;
+        cursor: pointer;
+        background-color: rgb(216, 0, 216);
+        border: none;
+        color: white;
+        border-radius: 6px;
+      }
+      .btn-reset {
+        background-color: rgb(146, 146, 146);
+      }
+      .btn-kembali {
+        background-color: red;
+      }
+      .btn-kembali:hover {
+        background-color: rgb(205, 0, 0);
+        transition-duration: 0.5s;
+      }
+
+      .btn-login:hover {
+        background-color: rgb(110, 0, 110);
+        transition-duration: 0.5s;
+      }
+
+      .btn-reset:hover {
+        background-color: rgb(114, 114, 114);
+        transition-duration: 0.5s;
+      }
+      p {
+        width: 200px;
+        margin: 0px auto;
+        margin-top: 10px;
+        text-align: center;
+        color: rgb(216, 0, 216);
+      }
+      p:hover {
+        color: rgb(120, 0, 120);
+        cursor: pointer;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-main-content">
+      <div class="main-content">
+        <h1>Tabel Barang</h1>
+        <button
+          type="button"
+          onclick="return confirm('Apakah anda yakin bluds?');"
+          class="btn-tambah"
+        >
+          Tambah
+        </button>
+        <table border="1px" cellspacing="0" cellpadding="10">
+          <!-- Table Header -->
+          <tr style="background-color: rgb(167, 167, 167)">
+            <th>No</th>
+            <th class="th-nama">Nama Barang</th>
+            <th>Stok</th>
+          </tr>
+
+          <!-- Table data -->
+          <tr>
+            <td>01</td>
+            <td>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptatum porro laborum rerum? Tenetur quidem iste, recusandae
+              assumenda dolores neque tempora!
+            </td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>02</td>
+            <td>Mie Sedap</td>
+            <td>100</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="second-content">
+        <form>
+          <h1 style="color: rgb(255, 217, 0)">Form Login</h1>
+          <input type="text" name="nama" placeholder="Masukkan Nama" />
+          <input type="email" name="email" placeholder="Masukkan Email" />
+          <input type="password" name="password" placeholder="Masukkan Pw" />
+          <button type="submit" class="btn-login">Login</button>
+          <button type="button" class="btn-kembali">Kembali</button>
+          <button
+            type="reset"
+            class="btn-reset"
+            onclick="return confirm('Apakah anda yakin?');"
+          >
+            Reset
+          </button>
+
+          <p>Lupa Kata Sandi? Ora Peduli</p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

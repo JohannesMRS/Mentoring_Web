@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .main-content {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: red;
+        margin: 10px auto;
+      }
+
+      h1 {
+        /* text-align: center; */
+      }
+      table {
+        /* margin: 10px auto; */
+        text-align: center;
+      }
+
+      .td-barang {
+        width: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-content">
+      <h1>Tabel Data Barang</h1>
+      <table border="1" cellspacing="0" cellpadding="5">
+        <tr>
+          <th>No</th>
+          <th class="td-barang">Nama Barang</th>
+          <th>Jenis</th>
+        </tr>
+        <tr>
+          <td>01</td>
+          <td>Pop Mie</td>
+          <td>Makanan</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
